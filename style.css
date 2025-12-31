@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, yellow, pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 450px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.container h2{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    background: linear-gradient(90deg, #7b2ff7, #00c853);
+    color: transparent;
+    background-clip: text;
+}
+.container form{
+    width: 100%;
+}
+.input-field{
+    margin-bottom: 15px;
+}
+
+.input-field label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 550;
+    color: #555;
+}
+
+.input-field input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-field input:focus{
+    border-color: #7b2ff7;
+}
+.container form button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 550;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(90deg, #7b2ff7, #00c853);
+    transition: 0.3s;
+}
+
+.container form button:hover{
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.container .result{
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #ddd;
+}
+
+.container .result p{
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.container .result span{
+    font-weight: 550;
+    color: #7b2ff7;
+}
+
+

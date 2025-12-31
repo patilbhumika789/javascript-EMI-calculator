@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>EMI Calculator</h2>
+        <form id="loanForm">
+            <div class="input-field">
+                <label>Loan Amount(₹)</label>
+                <input type="number" name="loanAmt" step="0.01">
+            </div>
+            <div class="input-field">
+                <label>Interest Rate(%)</label>
+                <input type="number" name="rate" step="0.01">
+            </div>
+            <div class="input-field">
+                <label>Tenure(Years)</label>
+                <input type="number" name="Tenure" step="0.01">
+            </div>
+            <button type="submit">Calculator EMI</button>
+        </form>
+        <div class="result">
+            <div class="field">
+                <p>Monthly EMI : ₹ <span id="emi">₹ 0</span></p>
+                <p>Total Interest : ₹ <span id="interest">₹ 0</span></p>
+                <p>Re-payment Amount : ₹<span id="repay">₹ 0</span></p>
+
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
